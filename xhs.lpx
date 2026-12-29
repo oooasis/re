@@ -3,6 +3,9 @@
 #!icon= https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/RedPaper.png
 
 
+[Rule]
+AND,((DOMAIN-SUFFIX,xiaohongshu.com),(PROTOCOL,QUIC)),REJECT
+
 [Rewrite]
 ^https:\/\/rec\.xiaohongshu\.com\/api\/sns\/v\d+\/homefeed response-body-json-jq '.data |= map(select(.type == "normal"))'
 
