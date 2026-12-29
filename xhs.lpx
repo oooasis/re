@@ -10,4 +10,4 @@ AND,((DOMAIN-SUFFIX,xiaohongshu.com),(PROTOCOL,QUIC)),REJECT
 ^https:\/\/rec\.xiaohongshu\.com\/api\/sns\/v\d+\/homefeed response-body-json-jq '.data |= map(select(.type == "normal"))'
 
 [MitM]
-hostname = rec.xiaohongshu.com
+hostname = rec.xiaohongshu.com, edith.xiaohongshu.com
